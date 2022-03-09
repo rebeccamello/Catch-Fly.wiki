@@ -1,7 +1,12 @@
-# Singelplayer game 
-**Gênero:** Hypercasual
+# Singleplayer game 
 
-## Plataforma e requerimentos
+## Geral
+- Gênero: Hypercasual
+- Público Alvo: livre
+- Classificação Indicativa (BR): Livre
+- Classificação Indicativa (EUA): E
+
+## Plataforma e Requerimentos
 
 | **Plataforma** |   **OS**    | **Geração** |
 |----------------|:-----------:|:-----------:|
@@ -15,12 +20,6 @@ Apple TV         | tvOS 15.2+  | Geração 4+
 SpriteKit       | Jogo geral + macânicas
 GameKit         | Game Center
 GamePlayKit     | 
-
-
-- Público Alvo: livre
-- Classificação Indicativa (BR): Livre
-- Classificação Indicativa (EUA): E
-
 
 ## Elevator Pitch
 Controle a mosca para fugir do gato desviando dos obstáculos que vem vindo.
