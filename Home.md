@@ -1,36 +1,53 @@
-# Singleplayer game 
+# Singleplayer Game
+
+1. [Geral](#geral)
+2. [Business](#business)
+    - [Elevados Pitch](#elevator-pitch)
+    - [Game Overview](#game-overview)
+    - [Game Outline](#game-outline)
+    - [Game Experience](#game-experience)
+    - [Jogos Similares](#jogos-similares)
+3. [Técnico](#técnico)
+    - [Plataforma e Requerimentos](#plataforma-e-requerimentos)
+    - [Frameworks](#frameworks-usados)
+    - [Idiomas](#idiomas-disponíveis)
+    - [Mecânicas](#mecânicas)
+4. [Equipe](#equipe)
+
 
 ## Geral
-- Gênero: Hypercasual
-- Público Alvo: livre
-- Classificação Indicativa (BR): Livre
-- Classificação Indicativa (EUA): E
+<table>
+    <tr>
+        <td><b>Gênero</b></td>
+        <td>Hypercasual</td>
+    </tr>
+    <tr>
+        <td><b>Público alvo</b></td>
+        <td>Livre</td>
+    </tr>
+    <tr>
+        <td rowspan="2" ><b>Classifição indicativa</b></td>
+        <td>Livre (BR)</td>
+    </tr>
+    <tr>
+        <td>Everyone (EUA)</td>
+    </tr>
+</table>
 
-## Plataforma e Requerimentos
+</br>
 
-| **Plataforma** |   **OS**    | **Geração** |
-|----------------|:-----------:|:-----------:|
-iPhone           | iOS 15.2+   | Geração 10+
-Apple TV         | tvOS 15.2+  | Geração 4+
-
-## Frameworks Usados
-
-| **Framework** |   **Uso**  
-|---------------|-----------
-SpriteKit       | Jogo geral + macânicas
-GameKit         | Game Center
-GamePlayKit     | 
+# Business
 
 ## Elevator Pitch
 Controle a mosca para fugir do gato desviando dos obstáculos que vem vindo.
 
-## Game Overview:
+## Game Overview
 Uma mosca está apenas dando uma volta pela casa, mas o gato percebe e começa a perseguir ela. A mosca precisa fugir desviando dos obstáculos. 
 
 ## Game Outline
 Os jogadores controlam a mosca, desviando dos obstáculos que aparecem na tela. O jogador consegue se desviar em 3 lanes diferentes.
 
-## Game Experience:
+## Game Experience
 O jogo é singleplayer e conforme o tempo os objetos aparecem mais rápidos na tela.
 
 - Como ganhar:
@@ -39,13 +56,6 @@ O jogo é singleplayer e conforme o tempo os objetos aparecem mais rápidos na t
 - Como perder:
     Encostou em algum obstáculo perde imediatamente.
 
-## Mecânicas:
-O jogo é 2D lateral. 
-
-| **Plataforma** | **Tipo** | **Descrição** |
-|----------------|:--------:|:-----------:|
-iPhone           | Swipe    | Cima e baixo
-Apple TV         | Swipe    | Cima e baixo
 
 ## Jogos Similares
 
@@ -78,8 +88,46 @@ Apple TV         | Swipe    | Cima e baixo
     </tr>
 </table>
 
+</br>
 
-## Time
+# Técnico
+
+## Plataforma e requerimentos
+
+| **Plataforma** |   **OS**    | **Geração** |
+|----------------|:-----------:|:-----------:|
+iPhone           | iOS 15.2+   | Geração 10+
+Apple TV         | tvOS 15.2+  | Geração 4+
+
+
+## Frameworks Usados
+
+| **Framework** |   **Uso**  
+|---------------|-----------
+SpriteKit       | Jogo geral + macânicas
+GameKit         | Game Center
+GamePlayKit     | 
+
+
+## Idiomas disponíveis
+
+|     **Idiomas**     |
+|---------------------|
+| Inglês (padrão)     |
+| Português - Brasil  |
+
+
+## Mecânicas:
+O jogo é 2D lateral. 
+
+| **Plataforma** | **Tipo** | **Descrição** |
+|----------------|:--------:|:-----------:|
+iPhone           | Swipe    | Cima e baixo
+Apple TV         | Swipe    | Cima e baixo
+
+</br>
+
+# Equipe
 
 <table>
     <tr>
