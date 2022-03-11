@@ -1,4 +1,4 @@
-# GDD -> Catch a Fly
+# GDD - Catch a Fly
 * [Home](https://github.com/rebeccamello/SinglePlayerGame/wiki)
 
 ## UML
