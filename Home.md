@@ -106,7 +106,7 @@ Apple TV         | tvOS 15.2+  | Geração 4+
 |---------------|-----------
 SpriteKit       | Jogo geral + macânicas
 GameKit         | Game Center
-GamePlayKit     | 
+GamePlayKit     | Randomização dos obstáculos
 
 
 ## Idiomas disponíveis
