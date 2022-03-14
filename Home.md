@@ -2,7 +2,7 @@
 
 1. [Geral](#geral)
 2. [Business](#business)
-    - [Elevados Pitch](#elevator-pitch)
+    - [Elevator Pitch](#elevator-pitch)
     - [Game Overview](#game-overview)
     - [Game Outline](#game-outline)
     - [Game Experience](#game-experience)
