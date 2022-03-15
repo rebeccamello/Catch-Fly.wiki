@@ -43,4 +43,12 @@ Personagens que aparecem no jogo.
         <td>Não</td>
         <td>Fim de jogo</td>
     </tr>
+    <tr>
+        <td align="center">
+            <img src="https://art.pixilart.com/250964746d88.gif" height="100px"/>
+        </td>
+        <td>Gato bravo. </td>
+        <td>Não</td>
+        <td>Menu</td>
+    </tr>
 </table>
