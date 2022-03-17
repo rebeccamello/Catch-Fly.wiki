@@ -8,3 +8,4 @@
 * [Botões](https://github.com/rebeccamello/SinglePlayerGame/wiki/Assets-Bot%C3%B5es)
 * [Obstáculos](https://github.com/rebeccamello/SinglePlayerGame/wiki/Assets-Obst%C3%A1culos)
 * [Personagens](https://github.com/rebeccamello/SinglePlayerGame/wiki/Assets-Personagens)
+* [Músicas e sons](https://github.com/rebeccamello/SinglePlayerGame/wiki/Assets-Músicas)
