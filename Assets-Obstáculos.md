@@ -35,9 +35,25 @@ Todos os obstáculos que podem aparecer durante o jogo.
     </tr>
     <tr>
         <td align="center">
-            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/feature/gdd/Arquivos/Imagens/Assets/Obstaculos/obs_luz.png" height="100px"/>
+            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/feature/gdd/Arquivos/Imagens/Assets/Obstaculos/obs_luz01.png" height="100px"/>
         </td>
-        <td>Luz de teto</td>
+        <td>Luz de teto (estilo 01)</td>
+        <td>1x1</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td align="center">
+            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/feature/gdd/Arquivos/Imagens/Assets/Obstaculos/obs_luz02.png" height="100px"/>
+        </td>
+        <td>Luz de teto (estilo 02)</td>
+        <td>1x1</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td align="center">
+            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/feature/gdd/Arquivos/Imagens/Assets/Obstaculos/obs_luz03.png" height="100px"/>
+        </td>
+        <td>Luz de teto (estilo 02)</td>
         <td>1x1</td>
         <td>3</td>
     </tr>
@@ -48,6 +64,30 @@ Todos os obstáculos que podem aparecer durante o jogo.
         <td>Vaso com planta</td>
         <td>1x1</td>
         <td>2</td>
+    </tr>
+    <tr>
+        <td align="center">
+            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/feature/gdd/Arquivos/Imagens/Assets/Obstaculos/obs_vasoPlantaSuperior.png" height="100px"/>
+        </td>
+        <td>Vaso de planta na estante</td>
+        <td>1x1</td>
+        <td>3 <b>ou</b> 2</td>
+    </tr>
+    <tr>
+        <td align="center">
+            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/feature/gdd/Arquivos/Imagens/Assets/Obstaculos/obs_vasoSuperior.png" height="100px"/>
+        </td>
+        <td>Vaso siples</td>
+        <td>1x1</td>
+        <td>3 <b>ou</b> 2</td>
+    </tr>
+    <tr>
+        <td align="center">
+            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/feature/gdd/Arquivos/Imagens/Assets/Obstaculos/obs_relogio.png" height="100px"/>
+        </td>
+        <td>Relogio de parede</td>
+        <td>1x1</td>
+        <td>3 <b>ou</b> 2</td>
     </tr>
     <tr>
         <td align="center">
