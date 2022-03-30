@@ -37,7 +37,7 @@ Personagens que aparecem no jogo.
     </tr>
     <tr>
         <td align="center">
-            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/feature/gdd/Arquivos/Imagens/Assets/Personagem/personagem_gatoEmosca.gif" height="100px"/>
+            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/dev/Arquivos/Imagens/Assets/Personagem/personagem_gatoEmosca.gif" height="100px"/>
         </td>
         <td>Gato e mosca. </td>
         <td>Não</td>
