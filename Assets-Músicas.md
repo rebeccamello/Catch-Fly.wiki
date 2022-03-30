@@ -37,8 +37,11 @@ Músicas e sons que aparecem durante o jogo jogo.
         <td>Som</td>
         <td>Uma vez</td>
     </tr>
+    <tr>
+        <td>
+            <a href="https://user-images.githubusercontent.com/48360732/160929827-11d03fd3-3190-4c10-855b-8c757537be72.mp4">Mosca pegou a moeda</a>
+        </td>
+        <td>Som</td>
+        <td>Uma vez</td>
+    </tr>
 </table>
-
-
-
-
