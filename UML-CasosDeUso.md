@@ -72,4 +72,4 @@
 ## Diagrama
 Todas as ligações são do tipo ```include```
 
-![Diagrama](https://github.com/rebeccamello/SinglePlayerGame/blob/feature/gdd/Arquivos/Imagens/UML/DiagramaCasosDeUso.png)
+![Diagrama](https://github.com/rebeccamello/SinglePlayerGame/blob/dev/Arquivos/Imagens/UML/DiagramaCasosDeUso.png)
