@@ -23,10 +23,10 @@
     </tr>
     <tr>
         <td><b>Público alvo</b></td>
-        <td>Livre</td>
+        <td>Adolescentes e Jovens</td>
     </tr>
     <tr>
-        <td rowspan="2" ><b>Classifição indicativa</b></td>
+        <td rowspan="2" ><b>Classificação indicativa</b></td>
         <td>Livre (BR)</td>
     </tr>
     <tr>
