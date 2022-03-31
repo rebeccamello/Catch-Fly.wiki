@@ -96,8 +96,8 @@ O jogo é singleplayer e conforme o tempo os objetos aparecem mais rápidos na t
 
 | **Plataforma** |   **OS**    | **Geração** |
 |----------------|:-----------:|:-----------:|
-iPhone           | iOS 15.2+   | Geração 10+
-Apple TV         | tvOS 15.2+  | Geração 4+
+iPhone           | iOS 14.7+   | Geração 10+
+Apple TV         | tvOS 14.7+  | Geração 4+
 
 
 ## Frameworks Usados
