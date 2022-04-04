@@ -4,6 +4,9 @@
 ## UML
 * [Casos de Uso](https://github.com/rebeccamello/SinglePlayerGame/wiki/UML-CasosDeUso)
 
+## Game Center
+* [Conquistas](https://github.com/rebeccamello/SinglePlayerGame/wiki/GameCenter-Conquistas)
+
 ## Assets
 * [Botões](https://github.com/rebeccamello/SinglePlayerGame/wiki/Assets-Bot%C3%B5es)
 * [Obstáculos](https://github.com/rebeccamello/SinglePlayerGame/wiki/Assets-Obst%C3%A1culos)
