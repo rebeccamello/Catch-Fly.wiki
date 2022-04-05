@@ -13,3 +13,6 @@
 * [Obstáculos](https://github.com/rebeccamello/SinglePlayerGame/wiki/Assets-Obst%C3%A1culos)
 * [Personagens](https://github.com/rebeccamello/SinglePlayerGame/wiki/Assets-Personagens)
 * [Músicas e sons](https://github.com/rebeccamello/SinglePlayerGame/wiki/Assets-Músicas)
+
+## Outros
+* [Paleta de Cor](https://github.com/rebeccamello/SinglePlayerGame/wiki/Paleta-cor)
