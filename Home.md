@@ -1,4 +1,11 @@
-# Singleplayer Game
+# Catch Fly
+
+<a href="https://apps.apple.com/us/app/catch-fly-the-escape/id1615619928">
+    <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GitHub/Capa-Git.jpg" 
+    alt="Capa do GitHub"/><br>
+</a>
+
+<br/>
 
 1. [Geral](#geral)
 2. [Business](#business)
@@ -15,7 +22,7 @@
 4. [Equipe](#equipe)
 
 
-## Geral
+# Geral
 <table>
     <tr>
         <td><b>Gênero</b></td>
