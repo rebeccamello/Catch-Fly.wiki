@@ -5,6 +5,7 @@
 * [Casos de Uso](https://github.com/rebeccamello/SinglePlayerGame/wiki/UML-CasosDeUso)
 
 ## Game Center
+* [Placar](https://github.com/rebeccamello/SinglePlayerGame/wiki/GameCenter-Placar)
 * [Conquistas](https://github.com/rebeccamello/SinglePlayerGame/wiki/GameCenter-Conquistas)
 
 ## Assets
