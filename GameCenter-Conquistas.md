@@ -12,7 +12,7 @@ Todas as conquistas dentro do jogo.
     </tr>
     <tr>
         <td align="center">
-            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GameCenter/Atingir_25.png" height="100px"/>
+            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GameCenter/Atingir_25.png" height="100px" width="100px"/>
         </td>
         <td>Visível</td>
         <td>Baby Bye Bye Fly</td>
@@ -21,7 +21,7 @@ Todas as conquistas dentro do jogo.
     </tr>
     <tr>
         <td align="center">
-            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GameCenter/Atingir_60.png" height="100px"/>
+            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GameCenter/Atingir_60.png" height="100px" width="100px"/>
         </td>
         <td>Visível</td>
         <td>Vovó Está Orgulhosa!</td>
@@ -30,7 +30,7 @@ Todas as conquistas dentro do jogo.
     </tr>
     <tr>
         <td align="center">
-            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GameCenter/Atingir_100.png" height="100px"/>
+            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GameCenter/Atingir_100.png" height="100px" width="100px"/>
         </td>
         <td>Visível</td>
         <td>100 Tempo Irmão</td>
@@ -39,7 +39,7 @@ Todas as conquistas dentro do jogo.
     </tr>
     <tr>
         <td align="center">
-            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GameCenter/Atingir_125.png" height="100px"/>
+            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GameCenter/Atingir_125.png" height="100px" width="100px"/>
         </td>
         <td>Visível</td>
         <td>Duro De Matar</td>
@@ -48,7 +48,7 @@ Todas as conquistas dentro do jogo.
     </tr>
     <tr>
         <td align="center">
-            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GameCenter/Atingir_150.png" height="100px"/>
+            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GameCenter/Atingir_150.png" height="100px" width="100px"/>
         </td>
         <td>Visível</td>
         <td>Survivor</td>
@@ -57,7 +57,7 @@ Todas as conquistas dentro do jogo.
     </tr>
     <tr>
         <td align="center">
-            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GameCenter/Atingir_80.png" height="100px"/>
+            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GameCenter/Atingir_80.png" height="100px" width="100px"/>
         </td>
         <td>Visível</td>
         <td>Humilde</td>
@@ -66,7 +66,7 @@ Todas as conquistas dentro do jogo.
     </tr>
     <tr>
         <td align="center">
-            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GameCenter/Coletar_5.png" height="100px"/>
+            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GameCenter/Coletar_5.png" height="100px" width="100px"/>
         </td>
         <td>Visível</td>
         <td>Troquinho</td>
@@ -75,7 +75,7 @@ Todas as conquistas dentro do jogo.
     </tr>
     <tr>
         <td align="center">
-            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GameCenter/Coletar_12.png" height="100px"/>
+            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GameCenter/Coletar_12.png" height="100px" width="100px"/>
         </td>
         <td>Visível</td>
         <td>Rico!</td>
@@ -84,7 +84,7 @@ Todas as conquistas dentro do jogo.
     </tr>
     <tr>
         <td align="center">
-            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GameCenter/MorrerNaVovo.png" height="100px"/>
+            <img src="https://github.com/rebeccamello/SinglePlayerGame/blob/update/gdd/Arquivos/Imagens/GameCenter/MorrerNaVovo.png" height="100px" width="100px"/>
         </td>
         <td>Oculto</td>
         <td>Aiiii!</td>
