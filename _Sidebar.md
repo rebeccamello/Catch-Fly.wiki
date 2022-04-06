@@ -10,6 +10,7 @@
 
 ## UX
 * [Paleta de Cor](https://github.com/rebeccamello/SinglePlayerGame/wiki/Paleta-cor)
+* [Telas](https://github.com/rebeccamello/SinglePlayerGame/wiki/Telas)
 
 ## Assets
 * [Botões](https://github.com/rebeccamello/SinglePlayerGame/wiki/Assets-Bot%C3%B5es)
