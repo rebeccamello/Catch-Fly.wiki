@@ -3,6 +3,7 @@
 
 ## UML
 * [Casos de Uso](https://github.com/rebeccamello/SinglePlayerGame/wiki/UML-CasosDeUso)
+* [Diagrama de Classes](https://github.com/rebeccamello/SinglePlayerGame/wiki/UML-DiagramaDeClasses)
 
 ## Game Center
 * [Placar](https://github.com/rebeccamello/SinglePlayerGame/wiki/GameCenter-Placar)
